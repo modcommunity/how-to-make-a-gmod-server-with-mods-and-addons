@@ -1,6 +1,6 @@
 A guide on how to set up a [Garry's Mod](https://store.steampowered.com/app/4000/Garrys_Mod/) server and download and install **mods** (addons) on both [Windows](https://www.microsoft.com/en-us/windows?r=1) and Linux!
 
-[**View Guide On TMC (Recommended Due To Better Formatting)**](https://blog.moddingcommunity.com/how-to-make-a-gmod-server-install-mods-addons/)
+[**View Guide On TMC (Recommended Due To Better Formatting)**](https://moddingcommunity.com/blog/how-to-make-a-gmod-server-install-mods-addons/)
 
 Garry's Mod is a popular sandbox game that thrives off of mods and user-created content, offering a vast library of mods to enhance gameplay. These mods, available on platforms like the [Steam Workshop](https://steamcommunity.com/app/4000/workshop/) and [GitHub](https://github.com/topics/gmod), add unique twists to the gameplay experience, from new maps and tools to entirely custom game modes.
 
