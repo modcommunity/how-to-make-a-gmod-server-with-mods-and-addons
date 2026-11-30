@@ -37,6 +37,7 @@ I wanted to note a couple of things before continuing in this guide.
     * [How do I add myself as an admin on the server?](#how-do-i-add-myself-as-an-admin-on-the-server)
     * [How do I show and edit file extensions in Windows?](#how-do-i-show-and-edit-file-extensions-in-windows)
     * [Can I make a script to automatically update the server files?](#can-i-make-a-script-to-automatically-update-the-server-files)
+* [Installing With The GameSpice App](#installing-with-the-gamespice-app)
 * [Additional Resources & Tools](#additional-resources--tools)
 * [Conclusion](#conclusion)
 
@@ -542,6 +543,41 @@ APP_ID=4020
 
 $STEAM_CMD_LOC/steamcmd.sh +force_install_dir $INSTALL_DIR +login "$STEAM_USER" "$STEAM_PASS" +app_update $APP_ID validate +quit
 ```
+
+## Installing With The GameSpice App
+[**GameSpice**](https://gamespice.net) is our **open source** gaming platform for games, mods, servers and addons, and the [GameSpice App](https://gamespice.net/app) is its desktop home. Its source is on [GitHub](https://github.com/gamespice-platform/app) under GPL-3.0.
+
+**WARNING** - The GameSpice App is **experimental and only partially tested**. Garry's Mod is in its supported list, but none of the per-game mod deployments are verified yet. Use it alongside the tools above rather than instead of them, and keep the backup from earlier in this guide.
+
+Install it:
+
+* **Linux**: `curl -fsSL https://gamespice.net/install.sh | sh` (no root needed).
+* **Windows**: `setup.exe` or `setup.msi` from the [releases page](https://github.com/gamespice-platform/app/releases). The portable build does not register the launcher or the `gs://` link handler.
+* **macOS**: the `.dmg` from the same releases page.
+
+The Workshop collection method earlier in this guide stays the recommended way to get addons onto your server. The app is for the other half: addons you download as files, and managing the server afterwards.
+
+| Use | What it does |
+| --- | --- |
+| Manual addons | Import a downloaded `.gma` (or a legacy addon folder) and it is deployed into `garrysmod/addons`. |
+| Sandboxes | Named addon sets with their own load order and deploy method, e.g. one per gamemode. |
+| Server browser | Live latency for your server, to check it is reachable. |
+| RCON | Run server commands using your `rcon_password`. |
+
+1. Open the app, add **Garry's Mod** and point it at your **server** folder.
+2. **Import** the addon file by dragging it onto the app window or using the import dialog.
+
+![Importing an addon in the GameSpice App](https://raw.githubusercontent.com/modcommunity/how-to-make-a-gmod-server-with-mods-and-addons/main/images/gamespice-import-mod.webp)
+
+3. Enable and disable addons from the mods list.
+
+![Imported addons in the GameSpice App](https://raw.githubusercontent.com/modcommunity/how-to-make-a-gmod-server-with-mods-and-addons/main/images/gamespice-local-mods.webp)
+
+4. Keep separate addon sets in **sandboxes**.
+
+![Sandboxes in the GameSpice App](https://raw.githubusercontent.com/modcommunity/how-to-make-a-gmod-server-with-mods-and-addons/main/images/gamespice-sandboxes.webp)
+
+Addons subscribed through the Workshop are mounted by the game itself and are not managed by the app. If something deploys to the wrong folder, [report it](https://github.com/gamespice-platform/app/issues). That is the most useful feedback the project can get right now.
 
 ## Additional Resources & Tools
 I just wanted to provide some helpful resources and tools for server owners who want to improve their management experience in Garry's Mod.
